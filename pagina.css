@@ -1,0 +1,206 @@
+/* Reset simples */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #000;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+header .logo {
+  display: block;
+  margin: 0 auto 10px;
+}
+
+header p {
+  font-style: italic;
+  font-size: 18px;
+  text-align: center; /* centralizado */
+  margin-bottom: 15px;
+}
+
+/* Navegação principal */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+nav ul li {
+  display: inline;
+}
+
+.botao {
+  display: inline-block;
+  padding: 8px 15px;
+  background-color: #d32f2f; /* vermelho RBD */
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.botao:hover {
+  background-color: #b71c1c; /* vermelho mais escuro */
+}
+
+/* Conteúdo principal */
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+h2, h3 {
+  color: #d32f2f;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+/* Imagens */
+.foto img {
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+/* Cards */
+.card {
+  background: #f5f5f5;
+  padding: 15px;
+  border-left: 5px solid #d32f2f;
+  margin: 20px auto;
+  border-radius: 8px;
+  max-width: 700px; /* largura definida igual para todos */
+}
+
+/* Aside igual ao card */
+aside {
+  background: #f5f5f5;
+  padding: 15px;
+  border-left: 5px solid #d32f2f;
+  margin: 20px auto;
+  border-radius: 8px;
+  max-width: 700px; /* mesma largura do card */
+}
+
+aside h3 {
+  margin-bottom: 10px;
+  color: #d32f2f;
+}
+
+aside ul {
+  list-style: disc inside;
+  margin-left: 10px;
+}
+
+/* Rodapé */
+footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* Navegação final */
+nav.fim {
+  display: flex;
+  justify-content: space-between; /* um em cada lado e um no meio */
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+nav.fim a {
+  flex: 1;
+  text-align: center;
+  margin: 0 5px;
+}
+.foto {
+  width: fit-content; /* largura do figure = largura da imagem */
+  margin: 20px auto;  /* centraliza figure na página */
+  text-align: center; /* centraliza o figcaption */
+}
+
+.foto img {
+  display: block; /* garante que a imagem seja tratada como bloco */
+  max-width: 100%;
+  height: auto;
+}
+
+.foto figcaption {
+  margin-top: 10px;
+  font-style: italic;
+  color: #333;
+}
+.fuego {
+  text-align: center; /* centraliza todo o conteúdo dentro da section */
+  margin: 20px 0;
+}
+
+.fuego h2 {
+  color: #d32f2f;
+  margin-bottom: 10px;
+}
+
+.fuego p {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+.galeria-cds {
+  text-align: center; /* centraliza título */
+  margin: 30px 0;
+}
+
+.galeria-cds h2 {
+  color: #d32f2f;
+  margin-bottom: 20px;
+}
+
+.galeria-cds .cds {
+  display: flex;           /* deixa os CDs em linha */
+  flex-wrap: wrap;         /* quebra para a linha de baixo se precisar */
+  justify-content: center; /* centraliza horizontalmente */
+  gap: 20px;               /* espaçamento entre imagens */
+}
+
+.galeria-cds .cds img {
+  width: 150px;           /* tamanho uniforme */
+  height: auto;
+  border-radius: 8px;     /* cantos arredondados */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* sombra sutil */
+  transition: transform 0.3s;
+}
+
+.galeria-cds .cds img:hover {
+  transform: scale(1.1);  /* efeito de zoom ao passar o mouse */
+}
+.musica {
+  text-align: center;   /* centraliza título e iframe */
+  margin: 30px auto;    /* espaço acima e abaixo */
+}
+
+.musica h2 {
+  color: #d32f2f;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
